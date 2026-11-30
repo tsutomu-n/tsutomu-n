@@ -1,4 +1,4 @@
-## About me
+## About me　👷
 
 I work at a civil engineering company in Japan and write software.
 
@@ -12,7 +12,7 @@ I'd rather build on the work of others than reinvent the wheel.
 Sometimes I spend more time building a tool than doing the task
 it was supposed to simplify.
 
-## Interests
+## Interests　🔍
 
 - Domain-driven problem solving
 - Workflow automation
@@ -20,12 +20,11 @@ it was supposed to simplify.
 - Quantitative research and hypothesis testing
 - Open source and AI-assisted development
 
-## Tools I use
+## Tools I use　🛠
 
 - **Languages:** Python, TypeScript, Rust
 - **Frontend:** Astro, Svelte, Tailwind CSS
 - **Infrastructure:** Linux, Proxmox, Tailscale
 
-## Education
+## Education　📖
 - The University of Texas
-
