@@ -1,24 +1,30 @@
-### Civil Engineering × Software Automation 👷
+## About me
 
-Civil engineering supervisor and full-stack dev in Japan with 10+ years of experience.  
-I build small, practical tools that replace spreadsheets and manual workflows.
+I work at a civil engineering company in Japan and write software.
 
-「紙・口頭・Excel依存」をなくし、誰でも回せる仕組みに置き換えることに関心あり。
+Most of my projects start with problems I've run into myself.
+I enjoy understanding the domain, exploring different approaches,
+and building things that are actually useful.
 
-## What I'm working on
-- Building knowledge systems for civil construction
-- Time-series analysis and data preprocessing
-- Writing company-wide manuals that actually get used
+I make extensive use of open source and AI.
+I'd rather build on the work of others than reinvent the wheel.
 
-## Projects
-- **LiDAR Volume Calculator** — automates earthwork volume calculation from point clouds
-- **Point Cloud Web Viewer** — browser-based LAS/LAZ visualization
-- **Construction Report Generator** — generates 3D heatmaps and cross-sections for earthwork analysis
+Sometimes I spend more time building a tool than doing the task
+it was supposed to simplify.
 
-## Now
-- Tooling: Python 3.13 (uv), Bun + Hono
-- Frontend: Astro v5, Svelte, Tailwind CSS v4
-- Infra & IoT: Proxmox, Tailscale, ESP32/Arduino
+## Interests
+
+- Domain-driven problem solving
+- Workflow automation
+- Data analysis and predictive modeling
+- Quantitative research and hypothesis testing
+- Open source and AI-assisted development
+
+## Tools I use
+
+- **Languages:** Python, TypeScript, Rust
+- **Frontend:** Astro, Svelte, Tailwind CSS
+- **Infrastructure:** Linux, Proxmox, Tailscale
 
 ## Education
 - The University of Texas
